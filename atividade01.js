@@ -1,4 +1,4 @@
-javascript 
+
 let materiais = ["Caderno", "Lápis", "Régua", "Cola"]; // Cria a lista
 console.log(materiais[0]); // Exibe o primeiro item
 materiais[1] = "Caneta"; // Altera o segundo item
