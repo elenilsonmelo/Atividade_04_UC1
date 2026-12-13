@@ -16,7 +16,6 @@ materiais.sort(); // Ordena os nomes
 for (let i = 0; i < materiais.length; i++) { // Percorre a lista
  console.log(i, materiais[i]); // Mostra índice e nome
 } // Encerra o laço
-
 const compras = [12, 8, 20, 10]; // Valores em reais
 let total = 0; // Inicia o acumulador
 for (let i = 0; i < compras.length; i++) { // Percorre valores
@@ -27,7 +26,6 @@ for (let i = 0; i < compras.length; i++) { // Percorre valores
  console.log(compras[i], "Fora da faixa"); // Exibe aviso
  } // Encerra a decisão
 } // Encerra a repetição
-
 const media = total / compras.length; // Calcula a média
 const maior = Math.max(...compras); // Obtém o maior valor
 const menor = Math.min(...compras); // Obtém o menor valor
