@@ -1,0 +1,20 @@
+javascript 
+let materiais = ["Caderno", "Lápis", "Régua", "Cola"]; // Cria a lista
+console.log(materiais[0]); // Exibe o primeiro item
+materiais[1] = "Caneta"; // Altera o segundo item
+materiais.push("Borracha", "Tesoura"); // Adiciona dois itens
+console.log(materiais.length); // Mostra a quantidade: 6
+
+console.log(materiais.pop()); // Retira Tesoura
+console.log(materiais.shift()); // Retira Caderno
+let posicao = materiais.indexOf("Régua"); // Localiza Régua
+if (posicao !== -1) { // Confirma que o item existe
+ materiais.splice(posicao, 1); // Remove um item
+} // Encerra a condição
+console.log(materiais.includes("Cola")); // Mostra true
+console.log(materiais.includes("Mochila")); // Mostra false
+materiais.sort(); // Ordena os nomes
+for (let i = 0; i < materiais.length; i++) { // Percorre a lista
+ console.log(i, materiais[i]); // Mostra índice e nome
+} // Encerra o laço
+
