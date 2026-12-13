@@ -4,7 +4,6 @@ console.log(materiais[0]); // Exibe o primeiro item
 materiais[1] = "Caneta"; // Altera o segundo item
 materiais.push("Borracha", "Tesoura"); // Adiciona dois itens
 console.log(materiais.length); // Mostra a quantidade: 6
-
 console.log(materiais.pop()); // Retira Tesoura
 console.log(materiais.shift()); // Retira Caderno
 let posicao = materiais.indexOf("Régua"); // Localiza Régua
@@ -28,4 +27,13 @@ for (let i = 0; i < compras.length; i++) { // Percorre valores
  console.log(compras[i], "Fora da faixa"); // Exibe aviso
  } // Encerra a decisão
 } // Encerra a repetição
+
+const media = total / compras.length; // Calcula a média
+const maior = Math.max(...compras); // Obtém o maior valor
+const menor = Math.min(...compras); // Obtém o menor valor
+console.log("Total: R$", total); // Exibe a soma
+console.log("Média: R$", media.toFixed(2)); // Exibe a média
+console.log("Maior:", maior, "Menor:", menor); // Exibe extremos
+const status = total <= 50 ? "No orçamento" : "Acima"; // Decide
+console.log(status); // Exibe a situação do orçamento
 
