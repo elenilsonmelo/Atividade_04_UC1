@@ -18,3 +18,14 @@ for (let i = 0; i < materiais.length; i++) { // Percorre a lista
  console.log(i, materiais[i]); // Mostra índice e nome
 } // Encerra o laço
 
+const compras = [12, 8, 20, 10]; // Valores em reais
+let total = 0; // Inicia o acumulador
+for (let i = 0; i < compras.length; i++) { // Percorre valores
+ total += compras[i]; // Soma o valor atual
+ if (compras[i] >= 10 && compras[i] <= 20) { // Testa faixa
+ console.log(compras[i], "Na faixa"); // Exibe classificação
+ } else { // Trata os demais valores
+ console.log(compras[i], "Fora da faixa"); // Exibe aviso
+ } // Encerra a decisão
+} // Encerra a repetição
+
